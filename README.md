@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohdimran-dev&label=Profile%20Views&color=70A5FD&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/mohdimran-dev?label=Followers&style=for-the-badge&color=70A5FD" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/repos/mohdimran-dev?label=Public%20Repositories&style=for-the-badge&color=70A5FD" alt="Public repositories" />
 </p>
 
 ---
@@ -97,13 +96,6 @@ A team-based college mini project to manage attendance records.
 *Status: Academic team project.*
 
 ---
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohdimran-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohdimran-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
 
 ---
 
