@@ -1,4 +1,3 @@
- ```markdown
 # 👋 Hi, I'm Mohd Imran
 
 <h3 align="center">Aspiring Full Stack Web Developer | MERN Stack Developer</h3>
@@ -138,7 +137,6 @@ A team-based college mini project to manage attendance records.
   </a>
 </p>
 
----
 
 <p align="center">
   <b>💡 "Consistency is the key to becoming a better developer."</b>
@@ -147,4 +145,3 @@ A team-based college mini project to manage attendance records.
 <p align="center">
   ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
 </p>
-```
