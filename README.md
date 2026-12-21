@@ -1,139 +1,92 @@
-# 👋 Hi, I'm Mohd Imran
+ Hi, I'm Mohd Imran 👋
 
-<h3 align="center">Aspiring Full Stack Web Developer | MERN Stack Developer</h3>
+Aspiring Full Stack Web Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Development;Learning+MERN+Stack;Building+Real+World+Projects;Always+Learning+New+Things" alt="Typing SVG" />
-</p>
+I'm an Information Technology student passionate about web development and building practical applications.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohdimran-dev&label=Profile%20Views&color=70A5FD&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/mohdimran-dev?label=Followers&style=for-the-badge&color=70A5FD" alt="GitHub followers" />
-</p>
-
----
-
-## 🚀 About Me
-
-- 🎓 B.Tech Information Technology student.
-- 💻 Aspiring Full Stack Web Developer.
-- 🌱 Currently learning JavaScript, React.js, Node.js, Express.js and MongoDB.
-- 🔭 Working on Nur Candles, a full-stack e-commerce project.
-- 🛠️ Interested in building practical web applications.
-- 🤝 Open to collaborating on beginner-friendly web development projects.
-- 🎯 Goal: Become a skilled Software Developer.
-- 📫 Reach me at: imran.official1248@gmail.com
+- 🌱 Currently learning JavaScript, Node.js, Express.js and MongoDB.
+- 💻 Interested in building full-stack web applications.
+- 🔭 Working on personal projects to improve my development skills.
+- 📚 Continuously learning and improving my programming knowledge.
+- 🎯 My goal is to become a skilled Full Stack Developer.
 
 ---
 
-## 💻 Tech Stack & Tools
+🛠️ Technologies & Tools
 
-### Frontend
+Frontend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" />
-</p>
+HTML | CSS | JavaScript | Bootstrap
 
-### Backend
+Backend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-</p>
+Node.js | Express.js | EJS
 
-### Tools
+Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+MongoDB | MySQL
 
-### Other Languages
+Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java" />
-</p>
+Git | GitHub | VS Code | Postman
 
 ---
 
-## 📌 Featured Projects
+🚀 My Projects
 
-### 🕯️ Nur Candles
-
-A handmade candle e-commerce application with customer and admin functionality.
-
-- Admin product management.
-- Product image uploads.
-- MongoDB database integration.
-- Customer product browsing.
-
-**Tech:** Node.js, Express.js, MongoDB, EJS, Multer.
-
-*Status: In Development.*
-
-### 🏡 Wanderlust
+1. Wanderlust
 
 An Airbnb-inspired accommodation listing application.
 
-- Listing management.
-- User authentication.
-- Reviews and authorization.
-- MongoDB integration.
+- Create and manage accommodation listings.
+- User authentication and authorization.
+- Reviews and ratings.
+- MongoDB database integration.
 
-**Tech:** Node.js, Express.js, MongoDB, EJS.
+Technologies: Node.js, Express.js, MongoDB, EJS.
 
-*Status: Learning and development project.*
+2. Nur Candles
 
-### 📊 College Attendance Monitoring System
+A handmade candle e-commerce application.
 
-A team-based college mini project to manage attendance records.
+- Product browsing.
+- Admin product management.
+- Product image uploads.
+- Database integration.
 
-- Admin and teacher functionality.
+Technologies: Node.js, Express.js, MongoDB, EJS, Multer.
+
+Status: In Development.
+
+3. College Attendance Monitoring System
+
+An academic team project designed to simplify college attendance management.
+
+- Admin and teacher dashboards.
 - Subject-wise attendance tracking.
 - Attendance percentage calculation.
-- Attendance visualization.
+- Defaulter identification.
 
-**Tech:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB.
+Technologies: HTML, CSS, JavaScript, Node.js, Express.js, MongoDB.
 
-*Status: Academic team project.*
+4. JavaScript Practice Projects
 
----
+Small projects built while learning JavaScript.
 
----
+- Quora Posts
+- Color Changer
+- Simon Says Game
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mohdimran-dev&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+Technologies: HTML, CSS, JavaScript.
 
 ---
 
-## 📈 Contribution & Commit Activity
+📫 Connect With Me
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohdimran-dev&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
-</p>
+- GitHub: "@mohdimran-dev" (https://github.com/mohdimran-dev)
+- Instagram: "@mohdimran462" (https://instagram.com/mohdimran462)
+- Email: imran.official1248@gmail.com
 
 ---
 
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://instagram.com/mohdimran462">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:imran.official1248@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/mohdimran-dev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-
-<p align="center">
-  <b>💡 "Consistency is the key to becoming a better developer."</b>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-</p>
+Always learning. Always building. Always improving.
