@@ -81,8 +81,6 @@ Technologies: HTML, CSS, JavaScript.
 
 ---
 
----
-
 </p>👀 Profile Views
 
 <p align="center">
