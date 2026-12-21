@@ -83,15 +83,6 @@ Technologies: HTML, CSS, JavaScript.
 
 ---
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohdimran-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohdimran-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mohdimran-dev&theme=tokyonight&hide_border=true" />
 </p>👀 Profile Views
 
 <p align="center">
